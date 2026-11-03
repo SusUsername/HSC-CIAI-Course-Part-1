@@ -1,4 +1,4 @@
-student_id,assignment_id,assignment_type,num_questions,difficulty,days_until_due,date_assigned,date_submitted,time_spent_minutes,num_work_sessions,completed_on_time,submitted_late_days,prior_completion_rate,prior_avg_grade,prior_avg_homework_time
+    student_id,assignment_id,assignment_type,num_questions,difficulty,days_until_due,date_assigned,date_submitted,time_spent_minutes,num_work_sessions,completed_on_time,submitted_late_days,prior_completion_rate,prior_avg_grade,prior_avg_homework_time
 S140,A8,reading,19,4,3,2026-02-17,2026-02-20,45.5,1,1,0,0.73,100.0,39.1
 S117,A16,worksheet,5,5,4,2026-01-09,2026-01-17,65.7,1,0,4,0.8,60.0,49.5
 S147,A7,quiz_prep,20,4,6,2026-01-06,2026-01-15,73.9,1,0,3,0.79,91.0,65.6
